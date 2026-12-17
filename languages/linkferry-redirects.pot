@@ -1,0 +1,547 @@
+# Copyright (C) 2026 Commerce Consulting Services
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: LinkFerry Redirects 1.1.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/linkferry-redirects\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-05T18:01:39+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: linkferry-redirects\n"
+
+#. Plugin Name of the plugin
+#: linkferry-redirects.php
+msgid "LinkFerry Redirects"
+msgstr ""
+
+#. Description of the plugin
+#: linkferry-redirects.php
+msgid "Redirect old addresses to new ones with 301, 302, 307 or 410, also while the old page still exists, and clear the cached copy of the old page for rules of single addresses."
+msgstr ""
+
+#. Author of the plugin
+#: linkferry-redirects.php
+msgid "Commerce Consulting Services"
+msgstr ""
+
+#: includes/admin.php:32
+msgid "301 Moved permanently"
+msgstr ""
+
+#: includes/admin.php:33
+msgid "302 Found (temporary)"
+msgstr ""
+
+#: includes/admin.php:34
+msgid "307 Temporary redirect"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "410 Gone"
+msgstr ""
+
+#: includes/admin.php:43
+#: includes/admin.php:44
+#: includes/admin.php:58
+#: includes/admin.php:283
+#: includes/admin.php:304
+msgid "Redirects"
+msgstr ""
+
+#. translators: %s: names of page cache plugins, such as "LiteSpeed Cache".
+#: includes/admin.php:95
+#, php-format
+msgid "Cached copies of the old addresses were cleared from %s."
+msgstr ""
+
+#: includes/admin.php:114
+msgid "Sorry, you are not allowed to manage redirects."
+msgstr ""
+
+#: includes/admin.php:127
+msgid "The 404 log is on."
+msgstr ""
+
+#: includes/admin.php:127
+msgid "The 404 log is off. Its entries are kept until you clear them or they expire."
+msgstr ""
+
+#: includes/admin.php:133
+msgid "The 404 log is cleared."
+msgstr ""
+
+#. translators: %d: number of rules.
+#: includes/admin.php:172
+#, php-format
+msgid "%d rule deleted."
+msgid_plural "%d rules deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of rules.
+#: includes/admin.php:183
+#, php-format
+msgid "%d rule enabled."
+msgid_plural "%d rules enabled."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of rules.
+#: includes/admin.php:185
+#, php-format
+msgid "%d rule disabled."
+msgid_plural "%d rules disabled."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin.php:219
+msgid "Rule saved."
+msgstr ""
+
+#: includes/admin.php:231
+msgid "Choose a CSV file to import."
+msgstr ""
+
+#: includes/admin.php:233
+msgid "The file is larger than 2 MB."
+msgstr ""
+
+#. translators: %d: number of rules.
+#: includes/admin.php:238
+#, php-format
+msgid "%d rule imported."
+msgid_plural "%d rules imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin.php:285
+#: includes/admin.php:319
+#: includes/admin.php:381
+msgid "Add rule"
+msgstr ""
+
+#: includes/admin.php:287
+#: includes/admin.php:387
+msgid "Import and export"
+msgstr ""
+
+#: includes/admin.php:289
+#: includes/admin.php:410
+msgid "404 log"
+msgstr ""
+
+#: includes/admin.php:294
+msgid "Search rules"
+msgstr ""
+
+#: includes/admin.php:305
+#: includes/rules.php:250
+msgid "That rule no longer exists."
+msgstr ""
+
+#: includes/admin.php:319
+msgid "Edit rule"
+msgstr ""
+
+#: includes/admin.php:326
+msgid "Match"
+msgstr ""
+
+#: includes/admin.php:328
+msgid "One address"
+msgstr ""
+
+#: includes/admin.php:329
+msgid "A pattern (regular expression)"
+msgstr ""
+
+#: includes/admin.php:334
+msgid "A pattern starts with ^ and matches the path in lowercase, such as ^/old-blog/(.*). Use $1 to $9 in the new address for the parts in brackets. Addresses with a rule of their own are tried first, then patterns in the order they were added. A pattern always passes the visitor's query on."
+msgstr ""
+
+#: includes/admin.php:338
+#: includes/class-rules-table.php:31
+msgid "Old address"
+msgstr ""
+
+#: includes/admin.php:340
+msgid "The path on this site, such as /old-page/. A full address works too; only its path and query are kept. Case and a trailing slash do not matter. For a pattern, the pattern itself."
+msgstr ""
+
+#: includes/admin.php:343
+#: includes/class-rules-table.php:33
+msgid "Type"
+msgstr ""
+
+#: includes/admin.php:347
+msgid "301 for a page that moved for good. 302 or 307 while the move is temporary. 410 for a page that is gone with no replacement."
+msgstr ""
+
+#: includes/admin.php:351
+#: includes/class-rules-table.php:32
+msgid "New address"
+msgstr ""
+
+#: includes/admin.php:353
+msgid "A path on this site, such as /new-page/, or a full address on any site. Leave empty for 410."
+msgstr ""
+
+#: includes/admin.php:356
+msgid "Query string"
+msgstr ""
+
+#: includes/admin.php:358
+msgid "Match the path whatever the query, and pass the visitor's query on to the new address"
+msgstr ""
+
+#: includes/admin.php:359
+msgid "Match only this exact query, such as /old/?id=5 (parameters in any order)"
+msgstr ""
+
+#: includes/admin.php:368
+msgid "Status"
+msgstr ""
+
+#: includes/admin.php:370
+msgid "Enabled"
+msgstr ""
+
+#: includes/admin.php:371
+msgid "A disabled rule is kept but never applied."
+msgstr ""
+
+#: includes/admin.php:375
+#: includes/class-rules-table.php:36
+msgid "Note"
+msgstr ""
+
+#: includes/admin.php:377
+msgid "For your own reference; visitors never see it."
+msgstr ""
+
+#: includes/admin.php:381
+msgid "Update rule"
+msgstr ""
+
+#: includes/admin.php:382
+#: includes/admin.php:406
+#: includes/admin.php:463
+msgid "Back to the list"
+msgstr ""
+
+#: includes/admin.php:390
+msgid "Import"
+msgstr ""
+
+#: includes/admin.php:391
+msgid "A CSV file whose first row names the columns: source, target, code, query, type, enabled and note. Only source is required; code defaults to 301, query to pass, type to exact (use regex for a pattern, which is never guessed from the source) and enabled to yes. Commas or semicolons both work."
+msgstr ""
+
+#: includes/admin.php:392
+msgid "Every row is checked first. If any row has a problem, nothing is imported and each problem is listed with its line."
+msgstr ""
+
+#: includes/admin.php:396
+msgid "Import rules"
+msgstr ""
+
+#: includes/admin.php:399
+msgid "Export"
+msgstr ""
+
+#: includes/admin.php:400
+msgid "All rules as a CSV file in the same columns, plus their hits and last hit time, which an import ignores."
+msgstr ""
+
+#: includes/admin.php:404
+msgid "Download CSV"
+msgstr ""
+
+#. translators: 1: the most addresses kept, 2: days after which an address that was not asked for again is removed.
+#: includes/admin.php:416
+#, php-format
+msgid "Addresses visitors asked for that do not exist, with how often and when last. Nothing about the visitor is stored. At most %1$d addresses are kept, and one that is not asked for again within %2$d days is removed. Visitors who are logged in are not counted, and neither are pages that a cache or the server answers without WordPress."
+msgstr ""
+
+#: includes/admin.php:424
+msgid "The log is on."
+msgstr ""
+
+#: includes/admin.php:424
+msgid "The log is off."
+msgstr ""
+
+#: includes/admin.php:428
+msgid "Switch off"
+msgstr ""
+
+#: includes/admin.php:428
+msgid "Switch on"
+msgstr ""
+
+#: includes/admin.php:432
+msgid "Clear the log"
+msgstr ""
+
+#: includes/admin.php:437
+msgid "No missing addresses recorded yet."
+msgstr ""
+
+#: includes/admin.php:439
+msgid "Address"
+msgstr ""
+
+#: includes/admin.php:439
+msgid "Requests"
+msgstr ""
+
+#: includes/admin.php:439
+msgid "Last asked for"
+msgstr ""
+
+#: includes/admin.php:454
+msgid "Create a redirect"
+msgstr ""
+
+#. translators: 1: number shown, 2: number recorded.
+#: includes/admin.php:460
+#, php-format
+msgid "Showing the %1$d most requested of %2$d."
+msgstr ""
+
+#: includes/class-rules-table.php:34
+msgid "Hits"
+msgstr ""
+
+#: includes/class-rules-table.php:35
+msgid "Last hit"
+msgstr ""
+
+#: includes/class-rules-table.php:51
+#: includes/class-rules-table.php:152
+msgid "Enable"
+msgstr ""
+
+#: includes/class-rules-table.php:52
+#: includes/class-rules-table.php:152
+msgid "Disable"
+msgstr ""
+
+#: includes/class-rules-table.php:53
+#: includes/class-rules-table.php:154
+msgid "Delete"
+msgstr ""
+
+#. translators: %s: number of rules.
+#: includes/class-rules-table.php:89
+#, php-format
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of rules.
+#: includes/class-rules-table.php:91
+#, php-format
+msgid "Enabled <span class=\"count\">(%s)</span>"
+msgid_plural "Enabled <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of rules.
+#: includes/class-rules-table.php:93
+#, php-format
+msgid "Disabled <span class=\"count\">(%s)</span>"
+msgid_plural "Disabled <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-rules-table.php:109
+msgid "No redirect rules yet."
+msgstr ""
+
+#: includes/class-rules-table.php:137
+msgid "Disabled"
+msgstr ""
+
+#: includes/class-rules-table.php:140
+msgid "Pattern"
+msgstr ""
+
+#: includes/class-rules-table.php:143
+msgid "Exact query"
+msgstr ""
+
+#: includes/class-rules-table.php:148
+msgid "Edit"
+msgstr ""
+
+#: includes/class-rules-table.php:161
+msgid "None, the page is gone"
+msgstr ""
+
+#: includes/class-rules-table.php:176
+msgid "Never"
+msgstr ""
+
+#: includes/csv.php:27
+msgid "The file is empty."
+msgstr ""
+
+#: includes/csv.php:45
+msgid "The first row must name the columns, including source."
+msgstr ""
+
+#: includes/regex.php:46
+msgid "Enter the pattern."
+msgstr ""
+
+#: includes/regex.php:49
+msgid "The pattern is too long."
+msgstr ""
+
+#: includes/regex.php:52
+msgid "The pattern must start with ^, so that it matches from the beginning of the address."
+msgstr ""
+
+#: includes/regex.php:55
+msgid "The pattern cannot contain spaces or control characters."
+msgstr ""
+
+#: includes/regex.php:60
+msgid "The pattern is not valid."
+msgstr ""
+
+#: includes/regex.php:65
+msgid "The pattern matches the home page or a WordPress admin, login or REST address. Make it more specific."
+msgstr ""
+
+#: includes/regex.php:71
+msgid "The pattern is too expensive to run: it can take very long on some addresses. Make it simpler."
+msgstr ""
+
+#: includes/rules.php:54
+#: includes/validate.php:75
+msgid "The new address must start with / or with http:// or https://."
+msgstr ""
+
+#. translators: %s: the addresses in the circle, joined by arrows.
+#: includes/rules.php:132
+#, php-format
+msgid "Visitors would be sent round in a circle: %s."
+msgstr ""
+
+#. translators: 1: an old address, 2: the old address its new address is redirected from again.
+#: includes/rules.php:158
+#, php-format
+msgid "%1$s leads to %2$s, which is redirected again, so visitors take one more step."
+msgstr ""
+
+#: includes/rules.php:172
+msgid "WP Super Cache cannot clear one address with a query. If it cached this one, delete its cache under Settings, WP Super Cache."
+msgstr ""
+
+#: includes/rules.php:184
+msgid "Cached pages that match a pattern are not cleared automatically. After adding or changing a pattern, clear your page cache once."
+msgstr ""
+
+#: includes/rules.php:196
+msgid "The new address uses $1 to $9, so a circle through this pattern cannot be checked when you save. Visitors are never sent to an address the same pattern matches."
+msgstr ""
+
+#. translators: %d: the most pattern rules that can be saved.
+#: includes/rules.php:263
+#, php-format
+msgid "At most %d pattern rules can be saved. Use exact rules, or delete a pattern."
+msgstr ""
+
+#. translators: %s: an old address.
+#: includes/rules.php:266
+#, php-format
+msgid "Another rule already redirects %s."
+msgstr ""
+
+#: includes/rules.php:297
+msgid "The rule could not be saved."
+msgstr ""
+
+#. translators: 1: line number in the CSV file, 2: what is wrong on that line.
+#: includes/rules.php:381
+#, php-format
+msgid "Line %1$d: %2$s"
+msgstr ""
+
+#. translators: 1: an old address, 2: line number.
+#: includes/rules.php:402
+#, php-format
+msgid "%1$s is already on line %2$d."
+msgstr ""
+
+#. translators: %s: an old address.
+#: includes/rules.php:408
+#, php-format
+msgid "A rule for %s already exists."
+msgstr ""
+
+#: includes/rules.php:415
+msgid "The file has no rules."
+msgstr ""
+
+#. translators: %d: the most pattern rules that can be saved.
+#: includes/rules.php:421
+#, php-format
+msgid "At most %d pattern rules can be saved. Nothing was imported."
+msgstr ""
+
+#: includes/rules.php:452
+msgid "The rules could not be saved. Nothing was imported."
+msgstr ""
+
+#: includes/slugs.php:118
+msgid "Added automatically when the page address changed."
+msgstr ""
+
+#: includes/validate.php:34
+msgid "Match is exact or regex."
+msgstr ""
+
+#: includes/validate.php:47
+msgid "Enter the old address."
+msgstr ""
+
+#: includes/validate.php:49
+msgid "WordPress admin, login and REST API addresses cannot be redirected."
+msgstr ""
+
+#: includes/validate.php:51
+msgid "The old address is too long."
+msgstr ""
+
+#: includes/validate.php:57
+msgid "Choose 301, 302, 307 or 410."
+msgstr ""
+
+#: includes/validate.php:63
+msgid "Query handling is pass or exact."
+msgstr ""
+
+#: includes/validate.php:65
+msgid "A pattern always passes the visitor's query on; exact query matching is for exact addresses."
+msgstr ""
+
+#: includes/validate.php:73
+msgid "Enter the new address."
+msgstr ""
+
+#: includes/validate.php:77
+msgid "The new address is the same as the old one."
+msgstr ""
+
+#: includes/validate.php:83
+msgid "Enabled is yes or no."
+msgstr ""

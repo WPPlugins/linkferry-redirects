@@ -1,0 +1,499 @@
+# Copyright (C) 2026 Commerce Consulting Services
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: LinkFerry Redirects 1.1.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/linkferry-redirects\n"
+"POT-Creation-Date: 2026-12-04T10:35:51+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: linkferry-redirects\n"
+
+#. Plugin Name of the plugin
+#: linkferry-redirects.php
+msgid "LinkFerry Redirects"
+msgstr "LinkFerry Redirects"
+
+#. Description of the plugin
+#: linkferry-redirects.php
+msgid "Redirect old addresses to new ones with 301, 302, 307 or 410, also while the old page still exists, and clear the cached copy of the old page for rules of single addresses."
+msgstr "Pāradresē vecās adreses uz jaunām ar 301, 302, 307 vai 410, arī tad, kad vecā lapa vēl pastāv, un atsevišķu adrešu noteikumiem notīra vecās lapas kešoto kopiju."
+
+#. Author of the plugin
+#: linkferry-redirects.php
+msgid "Commerce Consulting Services"
+msgstr "Commerce Consulting Services"
+
+#: includes/admin.php:32
+msgid "301 Moved permanently"
+msgstr "301 Pārvietota pavisam"
+
+#: includes/admin.php:33
+msgid "302 Found (temporary)"
+msgstr "302 Atrasta (uz laiku)"
+
+#: includes/admin.php:34
+msgid "307 Temporary redirect"
+msgstr "307 Pagaidu pāradresējums"
+
+#: includes/admin.php:35
+msgid "410 Gone"
+msgstr "410 Vairs nav"
+
+#: includes/admin.php:43 includes/admin.php:44 includes/admin.php:58
+#: includes/admin.php:283 includes/admin.php:304
+msgid "Redirects"
+msgstr "Pāradresējumi"
+
+#. translators: %s: names of page cache plugins, such as "LiteSpeed Cache".
+#: includes/admin.php:95
+#, php-format
+msgid "Cached copies of the old addresses were cleared from %s."
+msgstr "Veco adrešu saglabātās kopijas notīrītas no %s."
+
+#: includes/admin.php:114
+msgid "Sorry, you are not allowed to manage redirects."
+msgstr "Atvainojiet, jums nav atļauts pārvaldīt pāradresējumus."
+
+msgid "The 404 log is on."
+msgstr "404 žurnāls ir ieslēgts."
+
+msgid "The 404 log is off. Its entries are kept until you clear them or they expire."
+msgstr "404 žurnāls ir izslēgts. Ieraksti tiek saglabāti, līdz tos notīrāt vai tie beidzas."
+
+msgid "The 404 log is cleared."
+msgstr "404 žurnāls ir notīrīts."
+
+#. translators: %d: number of rules.
+#: includes/admin.php:172
+#, php-format
+msgid "%d rule deleted."
+msgid_plural "%d rules deleted."
+msgstr[0] "%d noteikums dzēsts."
+msgstr[1] "%d noteikumi dzēsti."
+msgstr[2] "Dzēsts %d noteikumu."
+
+#. translators: %d: number of rules.
+#: includes/admin.php:183
+#, php-format
+msgid "%d rule enabled."
+msgid_plural "%d rules enabled."
+msgstr[0] "%d noteikums iespējots."
+msgstr[1] "%d noteikumi iespējoti."
+msgstr[2] "Iespējots %d noteikumu."
+
+#. translators: %d: number of rules.
+#: includes/admin.php:185
+#, php-format
+msgid "%d rule disabled."
+msgid_plural "%d rules disabled."
+msgstr[0] "%d noteikums atspējots."
+msgstr[1] "%d noteikumi atspējoti."
+msgstr[2] "Atspējots %d noteikumu."
+
+#: includes/admin.php:219
+msgid "Rule saved."
+msgstr "Noteikums saglabāts."
+
+#: includes/admin.php:231
+msgid "Choose a CSV file to import."
+msgstr "Izvēlieties importējamo CSV failu."
+
+#: includes/admin.php:233
+msgid "The file is larger than 2 MB."
+msgstr "Fails ir lielāks par 2 MB."
+
+#. translators: %d: number of rules.
+#: includes/admin.php:238
+#, php-format
+msgid "%d rule imported."
+msgid_plural "%d rules imported."
+msgstr[0] "%d noteikums importēts."
+msgstr[1] "%d noteikumi importēti."
+msgstr[2] "Importēts %d noteikumu."
+
+#: includes/admin.php:285 includes/admin.php:319 includes/admin.php:381
+msgid "Add rule"
+msgstr "Pievienot noteikumu"
+
+#: includes/admin.php:287 includes/admin.php:387
+msgid "Import and export"
+msgstr "Importēt un eksportēt"
+
+msgid "404 log"
+msgstr "404 žurnāls"
+
+#: includes/admin.php:294
+msgid "Search rules"
+msgstr "Meklēt noteikumus"
+
+#: includes/admin.php:305 includes/rules.php:250
+msgid "That rule no longer exists."
+msgstr "Šis noteikums vairs nepastāv."
+
+#: includes/admin.php:319
+msgid "Edit rule"
+msgstr "Rediģēt noteikumu"
+
+msgid "Match"
+msgstr "Atbilstība"
+
+msgid "One address"
+msgstr "Viena adrese"
+
+msgid "A pattern (regular expression)"
+msgstr "Šablons (regulārā izteiksme)"
+
+msgid "A pattern starts with ^ and matches the path in lowercase, such as ^/old-blog/(.*). Use $1 to $9 in the new address for the parts in brackets. Addresses with a rule of their own are tried first, then patterns in the order they were added. A pattern always passes the visitor's query on."
+msgstr "Šablons sākas ar ^ un tiek salīdzināts ar ceļu mazajiem burtiem, piemēram, ^/vecais-blogs/(.*). Jaunajā adresē izmantojiet $1 līdz $9 iekavās ievietotajām daļām. Vispirms tiek pārbaudītas adreses ar savu noteikumu, tad šabloni tādā secībā, kādā tie pievienoti. Šablons vienmēr nodod tālāk apmeklētāja vaicājumu."
+
+#: includes/admin.php:338 includes/class-rules-table.php:31
+msgid "Old address"
+msgstr "Vecā adrese"
+
+msgid "The path on this site, such as /old-page/. A full address works too; only its path and query are kept. Case and a trailing slash do not matter. For a pattern, the pattern itself."
+msgstr "Ceļš šajā vietnē, piemēram, /vecā-lapa/. Der arī pilna adrese; tiek paturēts tikai tās ceļš un vaicājums. Burtu reģistram un beigu slīpsvītrai nav nozīmes. Šablonam šeit ievadiet pašu šablonu."
+
+#: includes/admin.php:343 includes/class-rules-table.php:33
+msgid "Type"
+msgstr "Tips"
+
+#: includes/admin.php:347
+msgid "301 for a page that moved for good. 302 or 307 while the move is temporary. 410 for a page that is gone with no replacement."
+msgstr "301 lapai, kas pārvietota pavisam. 302 vai 307, ja pārvietošana ir uz laiku. 410 lapai, kuras vairs nav un kurai nav aizstājēja."
+
+#: includes/admin.php:351 includes/class-rules-table.php:32
+msgid "New address"
+msgstr "Jaunā adrese"
+
+#: includes/admin.php:353
+msgid "A path on this site, such as /new-page/, or a full address on any site. Leave empty for 410."
+msgstr "Ceļš šajā vietnē, piemēram, /jauna-lapa/, vai pilna adrese jebkurā vietnē. Kodam 410 atstājiet tukšu."
+
+#: includes/admin.php:356
+msgid "Query string"
+msgstr "Vaicājuma virkne"
+
+#: includes/admin.php:358
+msgid "Match the path whatever the query, and pass the visitor's query on to the new address"
+msgstr "Atbilst ceļam neatkarīgi no vaicājuma, un apmeklētāja vaicājums tiek nodots tālāk uz jauno adresi"
+
+#: includes/admin.php:359
+msgid "Match only this exact query, such as /old/?id=5 (parameters in any order)"
+msgstr "Atbilst tikai tieši šim vaicājumam, piemēram, /veca/?id=5 (parametri jebkurā secībā)"
+
+#: includes/admin.php:368
+msgid "Status"
+msgstr "Statuss"
+
+#: includes/admin.php:370
+msgid "Enabled"
+msgstr "Iespējots"
+
+#: includes/admin.php:371
+msgid "A disabled rule is kept but never applied."
+msgstr "Atspējots noteikums tiek saglabāts, bet netiek piemērots."
+
+#: includes/admin.php:375 includes/class-rules-table.php:36
+msgid "Note"
+msgstr "Piezīme"
+
+#: includes/admin.php:377
+msgid "For your own reference; visitors never see it."
+msgstr "Jūsu pašu atsaucei; apmeklētāji to neredz."
+
+#: includes/admin.php:381
+msgid "Update rule"
+msgstr "Atjaunināt noteikumu"
+
+#: includes/admin.php:382 includes/admin.php:406 includes/admin.php:463
+msgid "Back to the list"
+msgstr "Atpakaļ uz sarakstu"
+
+#: includes/admin.php:390
+msgid "Import"
+msgstr "Importēt"
+
+msgid "A CSV file whose first row names the columns: source, target, code, query, type, enabled and note. Only source is required; code defaults to 301, query to pass, type to exact (use regex for a pattern, which is never guessed from the source) and enabled to yes. Commas or semicolons both work."
+msgstr "CSV fails, kura pirmajā rindā ir kolonnu nosaukumi: source, target, code, query, type, enabled un note. Obligāta ir tikai source; code pēc noklusējuma ir 301, query ir pass, type ir exact (šablonam rakstiet regex; tas netiek minēts pēc source) un enabled ir yes. Der gan komati, gan semikoli."
+
+#: includes/admin.php:392
+msgid "Every row is checked first. If any row has a problem, nothing is imported and each problem is listed with its line."
+msgstr "Vispirms tiek pārbaudīta katra rinda. Ja kādā rindā ir kļūda, netiek importēts nekas, un katra kļūda tiek parādīta ar tās rindas numuru."
+
+#: includes/admin.php:396
+msgid "Import rules"
+msgstr "Importēt noteikumus"
+
+#: includes/admin.php:399
+msgid "Export"
+msgstr "Eksportēt"
+
+#: includes/admin.php:400
+msgid "All rules as a CSV file in the same columns, plus their hits and last hit time, which an import ignores."
+msgstr "Visi noteikumi CSV failā ar tām pašām kolonnām, kā arī trāpījumi un pēdējā trāpījuma laiks, ko imports neņem vērā."
+
+#: includes/admin.php:404
+msgid "Download CSV"
+msgstr "Lejupielādēt CSV"
+
+msgid "Addresses visitors asked for that do not exist, with how often and when last. Nothing about the visitor is stored. At most %1$d addresses are kept, and one that is not asked for again within %2$d days is removed. Visitors who are logged in are not counted, and neither are pages that a cache or the server answers without WordPress."
+msgstr "Adreses, ko apmeklētāji pieprasīja un kuru nav, ar pieprasījumu skaitu un pēdējo reizi. Par apmeklētāju netiek glabāts nekas. Tiek paturētas ne vairāk kā %1$d adreses, un adrese, kas %2$d dienu laikā nav pieprasīta atkārtoti, tiek dzēsta. Pieteikušies apmeklētāji netiek skaitīti, tāpat kā lapas, uz kurām kešatmiņa vai serveris atbild bez WordPress."
+
+msgid "The log is on."
+msgstr "Žurnāls ir ieslēgts."
+
+msgid "The log is off."
+msgstr "Žurnāls ir izslēgts."
+
+msgid "Switch off"
+msgstr "Izslēgt"
+
+msgid "Switch on"
+msgstr "Ieslēgt"
+
+msgid "Clear the log"
+msgstr "Notīrīt žurnālu"
+
+msgid "No missing addresses recorded yet."
+msgstr "Trūkstošas adreses vēl nav reģistrētas."
+
+msgid "Address"
+msgstr "Adrese"
+
+msgid "Requests"
+msgstr "Pieprasījumi"
+
+msgid "Last asked for"
+msgstr "Pēdējo reizi pieprasīta"
+
+msgid "Create a redirect"
+msgstr "Izveidot pāradresāciju"
+
+msgid "Showing the %1$d most requested of %2$d."
+msgstr "Rāda %1$d visbiežāk pieprasītās no %2$d."
+
+#: includes/class-rules-table.php:34
+msgid "Hits"
+msgstr "Trāpījumi"
+
+#: includes/class-rules-table.php:35
+msgid "Last hit"
+msgstr "Pēdējais trāpījums"
+
+#: includes/class-rules-table.php:51 includes/class-rules-table.php:152
+msgid "Enable"
+msgstr "Iespējot"
+
+#: includes/class-rules-table.php:52 includes/class-rules-table.php:152
+msgid "Disable"
+msgstr "Atspējot"
+
+#: includes/class-rules-table.php:53 includes/class-rules-table.php:154
+msgid "Delete"
+msgstr "Dzēst"
+
+#. translators: %s: number of rules.
+#: includes/class-rules-table.php:89
+#, php-format
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] "Visi <span class=\"count\">(%s)</span>"
+msgstr[1] "Visi <span class=\"count\">(%s)</span>"
+msgstr[2] "Visi <span class=\"count\">(%s)</span>"
+
+#. translators: %s: number of rules.
+#: includes/class-rules-table.php:91
+#, php-format
+msgid "Enabled <span class=\"count\">(%s)</span>"
+msgid_plural "Enabled <span class=\"count\">(%s)</span>"
+msgstr[0] "Iespējoti <span class=\"count\">(%s)</span>"
+msgstr[1] "Iespējoti <span class=\"count\">(%s)</span>"
+msgstr[2] "Iespējoti <span class=\"count\">(%s)</span>"
+
+#. translators: %s: number of rules.
+#: includes/class-rules-table.php:93
+#, php-format
+msgid "Disabled <span class=\"count\">(%s)</span>"
+msgid_plural "Disabled <span class=\"count\">(%s)</span>"
+msgstr[0] "Atspējoti <span class=\"count\">(%s)</span>"
+msgstr[1] "Atspējoti <span class=\"count\">(%s)</span>"
+msgstr[2] "Atspējoti <span class=\"count\">(%s)</span>"
+
+#: includes/class-rules-table.php:109
+msgid "No redirect rules yet."
+msgstr "Pāradresējumu noteikumu vēl nav."
+
+#: includes/class-rules-table.php:137
+msgid "Disabled"
+msgstr "Atspējots"
+
+msgid "Pattern"
+msgstr "Šablons"
+
+#: includes/class-rules-table.php:143
+msgid "Exact query"
+msgstr "Precīzs vaicājums"
+
+#: includes/class-rules-table.php:148
+msgid "Edit"
+msgstr "Rediģēt"
+
+#: includes/class-rules-table.php:161
+msgid "None, the page is gone"
+msgstr "Nav, lapas vairs nav"
+
+#: includes/class-rules-table.php:176
+msgid "Never"
+msgstr "Nekad"
+
+#: includes/csv.php:27
+msgid "The file is empty."
+msgstr "Fails ir tukšs."
+
+#: includes/csv.php:45
+msgid "The first row must name the columns, including source."
+msgstr "Pirmajā rindā jābūt kolonnu nosaukumiem, arī source."
+
+msgid "Enter the pattern."
+msgstr "Ievadiet šablonu."
+
+msgid "The pattern is too long."
+msgstr "Šablons ir pārāk garš."
+
+msgid "The pattern must start with ^, so that it matches from the beginning of the address."
+msgstr "Šablonam jāsākas ar ^, lai tas atbilstu adreses sākumam."
+
+msgid "The pattern cannot contain spaces or control characters."
+msgstr "Šablonā nedrīkst būt atstarpes vai vadības rakstzīmes."
+
+msgid "The pattern is not valid."
+msgstr "Šablons nav derīgs."
+
+msgid "The pattern matches the home page or a WordPress admin, login or REST address. Make it more specific."
+msgstr "Šablons atbilst sākumlapai vai WordPress administrēšanas, pieteikšanās vai REST adresei. Padariet to konkrētāku."
+
+msgid "The pattern is too expensive to run: it can take very long on some addresses. Make it simpler."
+msgstr "Šablonu ir pārāk dārgi izpildīt: dažām adresēm tas var aizņemt ļoti ilgu laiku. Padariet to vienkāršāku."
+
+#: includes/rules.php:54 includes/validate.php:75
+msgid "The new address must start with / or with http:// or https://."
+msgstr "Jaunajai adresei jāsākas ar / vai ar http:// vai https://."
+
+#. translators: %s: the addresses in the circle, joined by arrows.
+#: includes/rules.php:132
+#, php-format
+msgid "Visitors would be sent round in a circle: %s."
+msgstr "Apmeklētāji tiktu sūtīti pa apli: %s."
+
+#. translators: 1: an old address, 2: the old address its new address is redirected from again.
+#: includes/rules.php:158
+#, php-format
+msgid "%1$s leads to %2$s, which is redirected again, so visitors take one more step."
+msgstr "%1$s ved uz %2$s, kas tiek pāradresēts vēlreiz, tāpēc apmeklētājiem ir viens solis vairāk."
+
+#: includes/rules.php:172
+msgid "WP Super Cache cannot clear one address with a query. If it cached this one, delete its cache under Settings, WP Super Cache."
+msgstr "WP Super Cache nevar notīrīt vienu adresi ar vaicājumu. Ja tas šo adresi ir saglabājis, izdzēsiet tā kešatmiņu sadaļā Iestatījumi, WP Super Cache."
+
+msgid "Cached pages that match a pattern are not cleared automatically. After adding or changing a pattern, clear your page cache once."
+msgstr "Kešatmiņā esošās lapas, kas atbilst šablonam, netiek notīrītas automātiski. Pēc šablona pievienošanas vai mainīšanas vienreiz notīriet lapu kešatmiņu."
+
+msgid "The new address uses $1 to $9, so a circle through this pattern cannot be checked when you save. Visitors are never sent to an address the same pattern matches."
+msgstr "Jaunajā adresē ir $1 līdz $9, tāpēc saglabājot nevar pārbaudīt, vai šis šablons neveido apli. Apmeklētāji nekad netiek sūtīti uz adresi, kas atbilst tam pašam šablonam."
+
+msgid "At most %d pattern rules can be saved. Use exact rules, or delete a pattern."
+msgstr "Var saglabāt ne vairāk kā %d šablonu noteikumus. Izmantojiet noteikumus konkrētām adresēm vai izdzēsiet kādu šablonu."
+
+#. translators: %s: an old address.
+#: includes/rules.php:266
+#, php-format
+msgid "Another rule already redirects %s."
+msgstr "Cits noteikums jau pāradresē %s."
+
+#: includes/rules.php:297
+msgid "The rule could not be saved."
+msgstr "Noteikumu neizdevās saglabāt."
+
+#. translators: 1: line number in the CSV file, 2: what is wrong on that line.
+#: includes/rules.php:381
+#, php-format
+msgid "Line %1$d: %2$s"
+msgstr "%1$d. rinda: %2$s"
+
+#. translators: 1: an old address, 2: line number.
+#: includes/rules.php:402
+#, php-format
+msgid "%1$s is already on line %2$d."
+msgstr "%1$s jau ir %2$d. rindā."
+
+#. translators: %s: an old address.
+#: includes/rules.php:408
+#, php-format
+msgid "A rule for %s already exists."
+msgstr "Noteikums adresei %s jau pastāv."
+
+#: includes/rules.php:415
+msgid "The file has no rules."
+msgstr "Failā nav neviena noteikuma."
+
+msgid "At most %d pattern rules can be saved. Nothing was imported."
+msgstr "Var saglabāt ne vairāk kā %d šablonu noteikumus. Nekas netika importēts."
+
+#: includes/rules.php:452
+msgid "The rules could not be saved. Nothing was imported."
+msgstr "Noteikumus neizdevās saglabāt. Nekas netika importēts."
+
+msgid "Added automatically when the page address changed."
+msgstr "Pievienots automātiski, mainoties lapas adresei."
+
+msgid "Match is exact or regex."
+msgstr "Atbilstība ir exact vai regex."
+
+#: includes/validate.php:47
+msgid "Enter the old address."
+msgstr "Ievadiet veco adresi."
+
+#: includes/validate.php:49
+msgid "WordPress admin, login and REST API addresses cannot be redirected."
+msgstr "WordPress administrēšanas, pieteikšanās un REST API adreses nevar pāradresēt."
+
+#: includes/validate.php:51
+msgid "The old address is too long."
+msgstr "Vecā adrese ir pārāk gara."
+
+#: includes/validate.php:57
+msgid "Choose 301, 302, 307 or 410."
+msgstr "Izvēlieties 301, 302, 307 vai 410."
+
+#: includes/validate.php:63
+msgid "Query handling is pass or exact."
+msgstr "Vaicājuma apstrāde ir pass vai exact."
+
+msgid "A pattern always passes the visitor's query on; exact query matching is for exact addresses."
+msgstr "Šablons vienmēr nodod tālāk apmeklētāja vaicājumu; precīza vaicājuma atbilstība ir domāta konkrētām adresēm."
+
+#: includes/validate.php:73
+msgid "Enter the new address."
+msgstr "Ievadiet jauno adresi."
+
+#: includes/validate.php:77
+msgid "The new address is the same as the old one."
+msgstr "Jaunā adrese ir tāda pati kā vecā."
+
+#: includes/validate.php:83
+msgid "Enabled is yes or no."
+msgstr "Enabled ir yes vai no."
+
+#~ msgid "The path on this site, such as /old-page/. A full address works too; only its path and query are kept. Case and a trailing slash do not matter."
+#~ msgstr "Ceļš šajā vietnē, piemēram, /veca-lapa/. Der arī pilna adrese; no tās saglabā tikai ceļu un vaicājumu. Lielajiem un mazajiem burtiem un slīpsvītrai beigās nav nozīmes."
+
+#~ msgid "A CSV file whose first row names the columns: source, target, code, query, enabled and note. Only source is required; code defaults to 301, query to pass and enabled to yes. Commas or semicolons both work."
+#~ msgstr "CSV fails, kura pirmajā rindā ir kolonnu nosaukumi: source, target, code, query, enabled un note. Obligāta ir tikai source; ja nav norādīts, code ir 301, query ir pass un enabled ir yes. Der gan komati, gan semikoli."
